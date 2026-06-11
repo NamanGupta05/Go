@@ -1,0 +1,35 @@
+Compiled
+Go tool run file directly without Vm
+Executable are different for OS
+
+What
+System apps to web apps - cloud
+already in production
+
+Object oriented Yes and No
+What u see on the screen is the code 
+
+Missing No try catch but does not needed
+Lexer doing alot of work for u
+
+What is Go Language?
+Go, also known as Golang, is an open-source, compiled, and statically typed programming language designed by Google. It was created 
+by Robert Griesemer, Rob Pike, and Ken Thompson and was first released to the public in 2009. The language was designed to address the 
+complexities and inefficiencies in large codebases and to improve programming productivity in an era of multicore, networked machines.
+
+Key Features of Go
+Simplicity and Readability: Go is known for its simplicity and readability, making it easy to learn and use. It has a clean syntax that is easy to understand, even for beginners.
+Concurrency: One of the standout features of Go is its built-in support for concurrency. It uses goroutines, which are lightweight 
+threads managed by the Go runtime, and channels for communication between goroutines.
+Performance: Go is designed to be high-performing. It is statically typed and compiled, which allows for efficient execution. 
+It also includes garbage collection to manage memory automatically.
+Robust Standard Library: Go comes with a robust standard library that provides a wide range of functionalities, from web development to network programming.
+Cross-Platform: Go supports multiple operating systems, including Windows, macOS, Linux, and more.
+
+Use Cases
+Go is versatile and can be used for various purposes, including:
+Web Development: Go is used to build fast and scalable web applications. Popular packages include net/http and html/template.
+Cloud & Network Services: With strong ecosystem tools and APIs on major cloud providers, Go is ideal for building cloud and network services.
+Command-line Interfaces: Go is also used to create fast and elegant command-line interfaces (CLIs) with packages like spf13/cobra.
+DevOps & Site Reliability: Go supports DevOps and Site Reliability Engineering (SRE) with its fast build times and lean syntax.
+
